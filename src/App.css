@@ -1,0 +1,148 @@
+/* ===== ROOT COLORS ===== */
+:root {
+  --bg: #f3f4f6;
+  --white: #ffffff;
+  --primary: #2563eb;
+  --primary-dark: #1e3a8a;
+  --text-dark: #111827;
+  --text-light: #6b7280;
+  --radius: 12px;
+  --shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* ===== GLOBAL RESET ===== */
+body {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  background: var(--bg);
+  color: var(--text-dark);
+}
+
+/* ===== CONTAINER ===== */
+.container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+/* ===== PAGE TITLE ===== */
+.title {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: var(--primary-dark);
+}
+
+/* ===== TEXT INPUT AREA ===== */
+.text-input-wrapper {
+  margin-bottom: 15px;
+}
+
+.text-input-wrapper label {
+  font-weight: 600;
+  margin-bottom: 6px;
+  display: block;
+  color: var(--text-dark);
+}
+
+.text-input {
+  width: 100%;
+  padding: 14px;
+  border-radius: var(--radius);
+  border: 1px solid #d1d5db;
+  font-size: 16px;
+  height: 200px;
+  background: var(--white);
+  box-shadow: var(--shadow);
+  resize: vertical;
+}
+
+/* ===== BUTTONS ===== */
+.controls {
+  display: flex;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.btn {
+  flex: 1;
+  padding: 12px 14px;
+  border-radius: var(--radius);
+  font-size: 16px;
+  cursor: pointer;
+  border: none;
+  font-weight: 600;
+  transition: 0.25s ease;
+}
+
+.btn:hover {
+  transform: translateY(-1px);
+}
+
+.btn:active {
+  transform: scale(0.97);
+}
+
+/* Primary button */
+.btn.primary {
+  background: var(--primary);
+  color: white;
+  box-shadow: var(--shadow);
+}
+
+.btn.primary:hover {
+  background: var(--primary-dark);
+}
+
+/* Outline button */
+.btn.outline {
+  background: white;
+  border: 2px solid var(--primary);
+  color: var(--primary);
+}
+
+.btn.outline:hover {
+  background: var(--primary);
+  color: white;
+}
+
+/* ===== STATS GRID ===== */
+.stats-panel {
+  margin-top: 25px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 18px;
+}
+
+/* ===== STAT CARD ===== */
+.stat-card {
+  background: var(--white);
+  padding: 20px;
+  border-radius: var(--radius);
+  text-align: center;
+  box-shadow: var(--shadow);
+}
+
+.stat-title {
+  font-size: 14px;
+  color: var(--text-light);
+}
+
+.stat-value {
+  font-size: 26px;
+  font-weight: 700;
+  margin-top: 6px;
+  color: var(--primary-dark);
+}
+
+/* ===== MOBILE ===== */
+@media (max-width: 600px) {
+  .title {
+    font-size: 1.6rem;
+  }
+
+  .stat-card {
+    padding: 16px;
+  }
+}
